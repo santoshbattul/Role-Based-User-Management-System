@@ -1,0 +1,25 @@
+﻿<div class="d-flex justify-content-center align-items-center vh-100">
+    <div class="card p-4" style="width:400px">
+
+        <h3 class="text-center mb-4">Login With Role</h3>
+
+        <form method="post" asp-action="RedirectToRole">
+
+            <!-- Dropdown -->
+            <div class="mb-3">
+                <select class="form-control" name="role" required>
+                    <option value="">-- Select Role --</option>
+                    <option value="Admin">Admin</option>
+                    <option value="NewUser">NewUser</option>
+                </select>
+            </div>
+
+            <!-- Button -->
+            <button type="submit" class="btn btn-primary w-100">
+                Login
+            </button>
+
+        </form>
+
+    </div>
+</div>
